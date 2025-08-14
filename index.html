@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Premium Animatsiyali Sayt</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/black-chalkboard-portfolio-demonstration-d-rendering-text-77915220.webp" type="image/x-icon">
+</head>
+<body>
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <nav id="navbar">
+        <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Men haqimda</a></li>
+            <li><a href="#skills">Ko'nikmalar</a></li>
+            <li><a href="#projects">Loyihalar</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <div class="hero-content">
+            <h1>Salom, Men Professional Dasturchi</h1>
+            <p class="subtitle">Frontend Mutahasis</p>
+            <p class="description">Zamonaviy texnologiyalar yordamida ajoyib veb-tajribalar yarataman. Har bir loyiha - bu yangi imkoniyat va ijodiy yechim.</p>
+            <div class="cta-buttons">
+                <button class="cta-button" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                    Loyihalarni Ko'rish
+                </button>
+                <button class="cta-button secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    Bog'lanish
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2 class="section-title">Men Haqimda</h2>
+        <div class="about-content">
+            <div class="profile-card">
+                <div class="profile-image">👨‍💻</div>
+                <h3>Abdulloh Safarov
+
+                    
+                </h3>
+                <p class="role">Senior Frontend Developer</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Loyihalar</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Yil tajriba</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Mamnunlik</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Mening Professional Sayohatim</h3>
+                <p>Men 3 yildan ortiq vaqt davomida frontend development sohasida faoliyat yuritaman. Zamonaviy JavaScript frameworklari, responsive dizayn va foydalanuvchi tajribasi (Kodlash) bo'yicha chuqur bilimga egaman.</p>
+                <p>Har bir loyihaga individual yondashuv bilan qarayman va mijozlarning ehtiyojlarini to'liq tushunishga harakat qilaman. Mening maqsadim - nafaqat chiroyli, balki funksional va foydalanuvchilar uchun qulay veb-ilovalar yaratish.</p>
+                <p>Doimiy o'rganish va rivojlanish mening asosiy tamoyillarimdan biri. Har doim yangi texnologiyalar va eng yaxshi amaliyotlar bilan tanishib turaman.</p>
+                <div class="skills-preview">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vue.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Node.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Professional Ko'nikmalarim</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>Frontend Development</h3>
+                <p>HTML5, CSS3, JavaScript (ES6+), React, Vue.js va boshqa zamonaviy texnologiyalar bilan professional darajada ishlash</p>
+                <div class="skill-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="95%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Foydalanuvchi interfeysi va tajribasi dizayni, Figma, Adobe XD, prototiplash va wireframing</p>
+                <div class="skill-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="88%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📱</div>
+                <h3>Responsive Design</h3>
+                <p>Barcha qurilmalarda mukammal ishlaydigon adaptiv dizayn, mobile-first yondashuv</p>
+                <div class="skill-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="92%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>Performance Optimization</h3>
+                <p>Veb-sayt tezligini optimallashtirish, SEO, Core Web Vitals va foydalanuvchi tajribasini yaxshilash</p>
+                <div class="skill-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="85%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Mening Eng Yaxshi Loyihalarim</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    🛒
+                    <div class="project-overlay">
+                        <button class="cta-button">Ko'rish</button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Premium E-commerce Platform</h3>
+                    <p>Zamonaviy onlayn do'kon platformasi - to'liq funksional, responsive dizayn va ajoyib foydalanuvchi tajribasi bilan</p>
+                    <div class="project-tags">
+                        <span class="project-tag">React</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">MongoDB</span>
+                        <span class="project-tag">Stripe</span>
+                    </div>
+                    <div class="project-buttons">
+                        <button class="project-button">Live Demo</button>
+                        <button class="project-button secondary">GitHub</button>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    📊
+                    <div class="project-overlay">
+                        <button class="cta-button">Ko'rish</button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Analytics Dashboard</h3>
+                    <p>Real-time ma'lumotlarni boshqarish va tahlil qilish uchun professional dashboard paneli</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Vue.js</span>
+                        <span class="project-tag">D3.js</span>
+                        <span class="project-tag">Firebase</span>
+                        <span class="project-tag">Chart.js</span>
+                    </div>
+                    <div class="project-buttons">
+                        <button class="project-button">Live Demo</button>
+                        <button class="project-button secondary">GitHub</button>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    🎵
+                    <div class="project-overlay">
+                        <button class="cta-button">Ko'rish</button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Music Streaming App</h3>
+                    <p>Interaktiv musiqa ijro etish ilovasi - playlist yaratish, qidiruv va ijtimoiy funksiyalar bilan</p>
+                    <div class="project-tags">
+                        <span class="project-tag">React Native</span>
+                        <span class="project-tag">Redux</span>
+                        <span class="project-tag">Spotify API</span>
+                        <span class="project-tag">AWS</span>
+                    </div>
+                    <div class="project-buttons">
+                        <button class="project-button">Live Demo</button>
+                        <button class="project-button secondary">GitHub</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Keling, Birga Ishlaylik!</h2>
+        <div class="contact-content">
+            <p>Loyiha bo'yicha gaplashish, hamkorlik qilish yoki shunchaki salomlashish uchun menga murojaat qiling. Har doim yangi imkoniyatlarga ochiqman!</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>WebAbdulloh@.osion</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h3>Telefon</h3>
+                    <p>+998 90 123 45 67</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <h3>Joylashuv</h3>
+                    <p>Toshkent, O'zbekiston</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Ismingiz *" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email manzilingiz *" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Loyiha mavzusi">
+                </div>
+                <div class="form-group">
+                    <textarea rows="6" placeholder="Loyiha haqida batafsil ma'lumot *" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Xabar Yuborish</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">💼</a>
+                <a href="#" class="social-link">📺</a>
+            </div>
+            <p>&copy; 2024 Abdulloh Safarov Portfolio. Barcha huquqlar himoyalangan.</p>
+            <p>❤️ bilan yaratilgan | Kokand, O'zbekiston</p>
+        </div>
+    </footer>
+<script src="main.js"></script>
+</body>
+</html>
